@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giridhar Pamisetty | NITK Surathkal</title>
+<meta name="description" content="Giridhar Pamisetty, Assistant Professor at NITK Surathkal. Research in text-to-speech synthesis, neural vocoders, expressive speech and generative models.">
+<meta property="og:title" content="Giridhar Pamisetty">
+<meta property="og:description" content="Assistant Professor, NITK Surathkal. Speech synthesis and generative models.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23283593'/%3E%3Cpath d='M5 19c5 0 5-9 10-9s5 12 12 5' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top">Giridhar Pamisetty</a>
+    <nav aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ INTRO ============ -->
+<section class="hero wrap" id="top">
+  <div>
+    <h1>Giridhar Pamisetty</h1>
+    <!-- EDIT: add your department here, e.g. "Assistant Professor, Department of ..." -->
+    <p class="role">Assistant Professor<br>National Institute of Technology Karnataka, Surathkal</p>
+    <p class="lead">I work on speech synthesis: building systems that speak many languages in many voices, with control over how each sentence is said.</p>
+    <p class="actions">
+      <a class="btn" href="mailto:giridhar.pamisetty@nitk.edu.in">Email me</a>
+      <a class="btn quiet" href="https://scholar.google.com/citations?user=2EW15t4AAAAJ&hl=en">Google Scholar</a>
+      <!-- EDIT: to share a CV, put cv.pdf in this folder and uncomment the next line
+      <a class="btn quiet" href="cv.pdf">CV</a> -->
+    </p>
+  </div>
+  <img src="photo.jpg" width="590" height="668" alt="Portrait of Giridhar Pamisetty">
+</section>
+
+<!-- ============ PITCH DEMO (delete this section to remove it) ============ -->
+<section class="demo wrap" aria-labelledby="demo-title">
+  <div class="demo-head">
+    <div>
+      <h2 id="demo-title">Prosody is the melody of speech</h2>
+      <p>Drag the points to reshape the pitch, then listen. The vowels stay the same; only the way they are said changes.</p>
+    </div>
+    <button class="btn" id="play" type="button">Play</button>
+  </div>
+  <div class="scope" id="scope">
+    <canvas id="spec" aria-hidden="true"></canvas>
+  </div>
+  <div class="tier" aria-hidden="true"><span>aa</span><span>ee</span><span>oo</span></div>
+  <p class="note">A simple source-filter synthesiser running in your browser, for illustration. It is not one of my research models.</p>
+</section>
+
+<!-- ============ RESEARCH ============ -->
+<section class="wrap block" id="research">
+  <h2>Research</h2>
+  <div class="cols">
+    <article>
+      <h3>Multilingual, multi-speaker text-to-speech</h3>
+      <p>A single end-to-end model that covers several languages and speakers, using a phoneme set shared across languages. This matters in places like India, with its many languages and regional variations.</p>
+    </article>
+    <article>
+      <h3>Neural vocoders</h3>
+      <p>Compact, language- and speaker-independent vocoders that reconstruct natural speech from acoustic features, guided by how humans produce speech.</p>
+    </article>
+    <article>
+      <h3>Expressive speech synthesis</h3>
+      <p>Expressive text-to-speech based on conditional flow matching, where a reference recording sets the speaking style.</p>
+    </article>
+    <article>
+      <h3>Speech-to-speech emotion transfer</h3>
+      <p>A diffusion framework that separates what is said from prosody and timbre, so that emotion carries over without leaking the source speaker's voice.</p>
+    </article>
+    <article>
+      <h3>Automatic dubbing</h3>
+      <p>Generating speech from subtitles in a target language, with timing aligned to the source video both within and between utterances.</p>
+    </article>
+    <article>
+      <h3>Synthetic data with language models</h3>
+      <p>Generating realistic financial transactions and electronic health records, so that models can be built without sharing sensitive data.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ PUBLICATIONS ============
+     To add a paper, copy one <li> block. data-topic is speech, data or graphs. -->
+<section class="wrap block" id="publications">
+  <div class="pub-head">
+    <h2>Publications</h2>
+    <div class="filters" role="group" aria-label="Filter publications by topic">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="speech" aria-pressed="false">Speech</button>
+      <button type="button" data-filter="data" aria-pressed="false">Synthetic data</button>
+      <button type="button" data-filter="graphs" aria-pressed="false">Graph learning</button>
+    </div>
+  </div>
+
+  <div class="year">
+    <h3>2025</h3>
+    <ul>
+      <li data-topic="speech">
+        <p class="t">Stream-TTS: A Low-Latency Text-to-Speech using Kolmogorov-Arnold Networks for Streaming Speech Applications</p>
+        <p><b>G. Pamisetty</b>, R. A. Easow, K. Gupta, K. S. R. Murty</p>
+        <p>ICASSP 2025, Hyderabad, India</p>
+      </li>
+      <li data-topic="data">
+        <p class="t">HiCARE-EHR: Hierarchical Conditional AutoRegressive Events for High-Fidelity EHRs</p>
+        <p><b>G. Pamisetty</b>, S. Batreddy, P. Verma, C. S. Babu</p>
+        <p>IEEE International Conference on Big Data 2025, Macau</p>
+      </li>
+      <li data-topic="data">
+        <p class="t">UniFi-LLM: A Unified Large Language Model for Financial Data Generation and Fraud Prediction</p>
+        <p><b>G. Pamisetty</b>, S. Batreddy, P. Verma, C. S. Babu</p>
+        <p>IEEE International Conference on Big Data 2025, Macau</p>
+      </li>
+      <li data-topic="data">
+        <p class="t">EHR CAN-Flow: Contrastively Aligned Normalizing Flows for Conditional EHR Generation</p>
+        <p>S. Batreddy, <b>G. Pamisetty</b>, P. Verma, C. S. Babu</p>
+        <p>IEEE International Conference on Big Data 2025, Macau</p>
+      </li>
+      <li data-topic="graphs">
+        <p class="t">Robust Graph Classification with Instance Independent Noisy Labels: An EM Approach using Kolmogorov-Arnold Networks</p>
+        <p>A. K. Pathan, R. Kulkarni, S. Batreddy, <b>G. Pamisetty</b>, P. Verma, C. S. Babu</p>
+        <p>International Joint Conference on Neural Networks (IJCNN) 2025</p>
+      </li>
+      <li data-topic="graphs">
+        <p class="t"><a href="https://doi.org/10.1109/ICBDA65366.2025.11211187">Retweet Link Prediction in Social Networks Through Enhanced Edge Feature Engineering</a></p>
+        <p>R. Kulkarni, <b>G. Pamisetty</b>, S. Batreddy, P. Verma, C. S. Babu</p>
+        <p>ICBDA 2025, pp. 348–353</p>
+      </li>
+    </ul>
+  </div>
+
+  <div class="year">
+    <h3>2024</h3>
+    <ul>
+      <li data-topic="data">
+        <p class="t"><a href="https://doi.org/10.1109/BigData62323.2024.10825057">EHRGPT: Leveraging Language Models for Generating Synthetic Health Records</a></p>
+        <p><b>G. Pamisetty</b>, S. Batreddy, P. Verma, C. S. Babu</p>
+        <p>IEEE International Conference on Big Data 2024, Washington, DC, pp. 4579–4587</p>
+      </li>
+      <li data-topic="graphs">
+        <p class="t"><a href="https://doi.org/10.1109/BigData62323.2024.10824951">Adaptive Neighborhood Sampling and KAN-Based Edge Features for Enhanced Fraud Detection</a></p>
+        <p>S. Batreddy, <b>G. Pamisetty</b>, M. Kothuri, P. Verma, C. S. Babu</p>
+        <p>IEEE International Conference on Big Data 2024, Washington, DC, pp. 3375–3381</p>
+      </li>
+    </ul>
+  </div>
+
+  <div class="year">
+    <h3>2023</h3>
+    <ul>
+      <li data-topic="speech">
+        <p class="t"><a href="https://doi.org/10.1109/ICASSP49357.2023.10095839">Lightweight Prosody-TTS for Multi-Lingual Multi-Speaker Scenario</a></p>
+        <p><b>G. Pamisetty</b>, S. C. Varun, K. S. R. Murty</p>
+        <p>ICASSP 2023, Rhodes Island, Greece</p>
+      </li>
+      <li data-topic="speech">
+        <p class="t"><a href="https://doi.org/10.1109/NCC56989.2023.10067968">A Non-Linear Source-Filter Based Vocoder with Prosody Control</a></p>
+        <p><b>P. Giridhar</b>, G. Ramesh, K. S. R. Murty</p>
+        <p>National Conference on Communications (NCC) 2023, Guwahati, India</p>
+      </li>
+    </ul>
+  </div>
+
+  <div class="year">
+    <h3>2022</h3>
+    <ul>
+      <li data-topic="speech">
+        <p class="t"><a href="https://doi.org/10.1007/s00034-022-02126-z">Prosody-TTS: An End-to-End Speech Synthesis System with Prosody Control</a></p>
+        <p><b>G. Pamisetty</b>, K. S. R. Murty</p>
+        <p>Circuits, Systems, and Signal Processing (journal)</p>
+      </li>
+      <li data-topic="speech">
+        <p class="t"><a href="https://doi.org/10.1007/s00034-022-02123-2">Neural Comb Filtering Using Sliding Window Attention Network for Speech Enhancement</a></p>
+        <p>V. Parvathala, S. Andhavarapu, <b>G. Pamisetty</b>, et al.</p>
+        <p>Circuits, Systems, and Signal Processing (journal)</p>
+      </li>
+      <li data-topic="speech">
+        <p class="t"><a href="https://doi.org/10.1109/NCC55593.2022.9806799">Subtitle Synthesis using Inter and Intra Utterance Prosodic Alignment for Automatic Dubbing</a></p>
+        <p><b>G. Pamisetty</b>, S. R. M. Kodukula</p>
+        <p>National Conference on Communications (NCC) 2022, pp. 250–255</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ BACKGROUND ============ -->
+<section class="wrap block" id="background">
+  <h2>Background</h2>
+  <div class="split">
+    <div>
+      <h3>Positions</h3>
+      <dl>
+        <div><dt>Current</dt><dd><b>Assistant Professor</b>, NITK Surathkal</dd></div>
+        <div><dt>Previously</dt><dd><b>Research Scientist</b>, IIT Hyderabad</dd></div>
+        <div><dt>Internship</dt><dd><b>Sony Research India</b><br>Multilingual, multi-speaker speech synthesis with duration control for automatic dubbing</dd></div>
+        <div><dt>Internship</dt><dd><b>University of Tokyo</b><br>Sakura Science Program, with Prof. Masashi Sugiyama</dd></div>
+      </dl>
+    </div>
+    <div>
+      <h3>Education</h3>
+      <dl>
+        <div><dt>2019–2023</dt><dd><b>Ph.D., Electrical Engineering</b>, IIT Hyderabad<br>Advised by Dr. K. Sri Rama Murty</dd></div>
+        <div><dt>2017–2019</dt><dd><b>M.Tech., Electrical Engineering</b>, IIT Hyderabad</dd></div>
+        <div><dt>2011–2015</dt><dd><b>B.Tech., Electronics and Communication Engineering</b>, JNTU Anantapur</dd></div>
+      </dl>
+    </div>
+    <div>
+      <h3>Awards</h3>
+      <dl>
+        <div><dt>2025</dt><dd><b>3rd place, LIMMITS'25 challenge</b>, ICASSP 2025</dd></div>
+        <div><dt>2023</dt><dd><b>2nd place, LIMMITS grand challenge</b>, ICASSP 2023</dd></div>
+        <div><dt>2023</dt><dd><b>Best paper award</b>, signal processing track, NCC 2023</dd></div>
+      </dl>
+    </div>
+    <div>
+      <h3>Projects</h3>
+      <dl>
+        <div><dt>2023–2024</dt><dd><b>Automatic dubbing for Isha Foundation</b><br>Multilingual dubbing that keeps the emotion of the original speech</dd></div>
+        <div><dt>2019</dt><dd><b>Tamil text-to-speech for QuLabs</b></dd></div>
+        <div><dt>2017–2018</dt><dd><b>Speech interface for form filling (SiFA)</b><br>Sponsored by MHRD, for government forms</dd></div>
+      </dl>
+    </div>
+    <div>
+      <h3>Teaching and mentoring</h3>
+      <!-- EDIT: add the courses you teach at NITK here -->
+      <p>At IIT Hyderabad I guided M.Tech. students and interns, and for three years ran lab sessions for the AI and Emerging Technologies certification program with TalentSprint.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p><a class="mail" href="mailto:giridhar.pamisetty@nitk.edu.in">giridhar.pamisetty@nitk.edu.in</a></p>
+    <!-- EDIT: add your office room and department here -->
+    <p>National Institute of Technology Karnataka<br>Surathkal, Mangaluru, Karnataka 575025, India</p>
+  </div>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
