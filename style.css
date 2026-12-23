@@ -35,6 +35,11 @@ h1{font-size:clamp(2.6rem,6.6vw,4.9rem);line-height:1;letter-spacing:-.035em;fon
 h2{font-size:clamp(1.7rem,3.2vw,2.2rem);line-height:1.15;letter-spacing:-.02em;font-weight:700}
 h3{font-size:1.125rem;line-height:1.35;font-weight:700}
 
+.about{display:grid;grid-template-columns:8rem 1fr;gap:1rem;padding-bottom:clamp(3rem,6vw,5rem)}
+.about h2{font-size:1.4rem}
+.about p{max-width:46em;text-wrap:pretty}
+.about p+p{margin-top:1rem}
+
 .demo-head{display:flex;justify-content:space-between;align-items:end;gap:1.5rem;margin-bottom:1.2rem}
 .demo h2{font-size:1.4rem}
 .demo-head p{color:var(--soft);margin-top:.35rem;max-width:42em}
@@ -84,6 +89,7 @@ dt{color:var(--blue);font-weight:500}
   .hero img{width:150px;order:-1}
   nav{gap:1.1rem;font-size:.93rem}
   .demo-head{flex-direction:column;align-items:start}
+  .about{grid-template-columns:1fr;gap:.7rem}
   .year{grid-template-columns:1fr;gap:.9rem}
   dl>div{grid-template-columns:5.8rem 1fr}
 }
